@@ -35,7 +35,7 @@ const providerProfileSchema = new mongoose.Schema({
         required: [true, "Timezone is required"],
         validate: {
             validator: isValidTimeZone,
-            message: "Invalid time zone",
+            message: "Enter a valid time zone, like Asia/Kolkata",
         },
     },
 }, { timestamps: true });
