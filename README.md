@@ -9,11 +9,12 @@ This is a learning project built with the MERN stack. It is a **work in progress
 - Register and login with JWT
 - Password hashing with bcrypt
 - Protected routes and role checks
-- Providers can create their business profile
+- Providers can create and view their business profile
+- Providers can add and list their services (appointment types)
 
 ## Planned
 
-- Appointment types, working hours, breaks and holidays
+- Working hours, breaks and holidays
 - Available slots, booking, rescheduling and cancelling
 - Protection against double booking
 - React and Tailwind frontend
@@ -57,5 +58,8 @@ You need Node.js 20.19 or newer and a MongoDB database.
 | POST | `/api/auth/login` | Anyone | Get a token |
 | GET | `/api/auth/me` | Logged-in users | See your own account |
 | POST | `/api/providers/profile` | Providers | Create your business profile |
+| GET | `/api/providers/profile` | Providers | See your business profile |
+| POST | `/api/providers/appointment-types` | Providers | Add a service |
+| GET | `/api/providers/appointment-types` | Providers | List your services |
 
 Protected addresses need the header `Authorization: Bearer <token>`.
